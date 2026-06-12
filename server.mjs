@@ -126,8 +126,8 @@ const CONTENT_TYPES = {
 };
 
 const PUBLIC_ASSETS = new Map([
-  ["/", "index.html"],
-  ["/index.html", "index.html"],
+  ["/", "v2/index.html"],
+  ["/index.html", "v2/index.html"],
   ["/v2", "v2/index.html"],
   ["/v2/", "v2/index.html"],
   ["/v2/index.html", "v2/index.html"],
@@ -1043,7 +1043,6 @@ function resolveDistPath(rootDir, routePath) {
 }
 
 function getDistRelativePath(routePath) {
-  if (routePath === "/" || routePath === "/index.html") return "index.html";
   if (routePath === "/chat" || routePath === "/chat/" || routePath === "/chat/index.html") {
     return "chat/index.html";
   }

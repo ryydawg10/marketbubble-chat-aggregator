@@ -16,7 +16,6 @@ export default defineConfig({
       input: {
         admin: "admin/index.html",
         chat: "chat/index.html",
-        viewer: "index.html",
       },
     },
   },
